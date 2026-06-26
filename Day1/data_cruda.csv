@@ -1,0 +1,9 @@
+transaction_id,game_title,units_sold,price_usd,discount_applied,status
+1001,Counter-Strike 2 - Prime Status,1,14.99,0.10,Completed
+1002,Cyberpunk 2077,-2,29.99,0.00,Completed
+1003,,1,14.50,0.15,Completed
+1004,Age of Empires II: DE,1,19.99 USD,0.20,Completed
+1001,Counter-Strike 2 - Prime Status,1,14.99,0.10,Completed
+1005,Hollow Knight,3,14.99,NaN,Pending
+1006,DOOM Eternal,1,19.99,0.00,Failed
+1007,Stardew Valley,2,14.99,0.05,Completed
